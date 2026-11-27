@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.nuvio.bailapro",
+        "sha256_cert_fingerprints": ["BD:A5:6E:51:B2:F1:D4:00:94:53:FD:67:F2:BD:84:07:30:4B:C0:20:B0:04:5F:5B:94:E5:E0:1C:2D:A4:53:02"]
+      }
+    }]
